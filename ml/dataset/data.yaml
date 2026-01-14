@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 10
+names: ['battery', 'components', 'connector', 'cutter', 'dmm', 'pen', 'pen_box', 'stapler', 'tweezer', 'wires']
+
+roboflow:
+  workspace: northeastern-3nmlo
+  project: drawer-mapping-mcw1s
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/northeastern-3nmlo/drawer-mapping-mcw1s/dataset/1
